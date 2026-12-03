@@ -1,3 +1,0 @@
-zlib
-
-(source compiled from emscripten ports)
