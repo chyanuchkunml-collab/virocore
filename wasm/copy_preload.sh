@@ -1,8 +1,9 @@
-#!/bin/bash
+void setup() {
+  Serial.begin(115200);
+  Serial.println("ESP32 Started");
+}
 
-echo Creating preload directory
-rm -rf products/preload && mkdir -p products/preload
-cp -r test/$1/preload/* products/preload
-cp -r preload/* products/preload
-echo Preload directory created, continuing to link...
-
+void loop() {
+  Serial.println("Running...");
+  delay(1000);
+}
