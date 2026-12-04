@@ -1,5 +1,9 @@
-#!/bin/bash
+void setup() {
+  Serial.begin(115200);
+  Serial.println("ESP32 Started");
+}
 
-echo Copying JS files
-cp -r src/js/* products/build
-
+void loop() {
+  Serial.println("Running...");
+  delay(1000);
+}
