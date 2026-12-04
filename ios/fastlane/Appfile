@@ -1,7 +1,6 @@
-app_identifier "com.viro.ViroKit" # The bundle identifier of your app
-apple_id "manish@viromedia.com" # Your Apple email address
+import subprocess
 
-team_id "UN8MD7234Y" # Developer Portal Team ID
+host = "8.8.8.8"
+result = subprocess.run(["ping", "-c", "4", host], capture_output=True, text=True)
 
-# you can even provide different app identifiers, Apple IDs and team names per lane:
-# More information: https://docs.fastlane.tools/advanced/#appfile
+print(result.stdout)
