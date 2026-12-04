@@ -1,11 +1,13 @@
-#include <stdio.h>
-#include "VROViewScene.h"
-#include "VRORendererTestHarness.h"
+const int ledPin = 2;
 
-int main(int argc, char ** argv) {
-#ifdef WASM_PLATFORM
-    VROViewScene *view = new VROViewScene(VRORendererTestType::FBX);
-#else
-    printf("ESM is not defined! Startup canceled");
-#endif
+void setup() {
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(ledPin, HIGH);
+  delay(1000);
+
+  digitalWrite(ledPin, LOW);
+  delay(1000);
 }
