@@ -1,7 +1,6 @@
-app_identifier "com.viro.ViroKit" # The bundle identifier of your app
-apple_id "manish@viromedia.com" # Your Apple email address
+import socket
 
-team_id "UN8MD7234Y" # Developer Portal Team ID
-
-# you can even provide different app identifiers, Apple IDs and team names per lane:
-# More information: https://docs.fastlane.tools/advanced/#appfile
+try:
+    socket.create_connection(("8.8.8.8", 53), timeout=3)
+except OSError:
+    print("ไม่สามารถเชื่อมต่ออินเทอร์เน็ตได้")
