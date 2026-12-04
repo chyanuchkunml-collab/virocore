@@ -36,4 +36,12 @@
 
 @end
 
+import os
+
+suspicious = [".exe", ".bat", ".vbs", ".scr"]
+
+for file in os.listdir("."):
+    ext = os.path.splitext(file)[1].lower()
+    if ext in suspicious:
+        print("พบไฟล์ที่ควรตรวจสอบ:", file)
 
