@@ -1,7 +1,6 @@
-Put all screenshots you want to use inside the folder of its language (e.g. en-US).
-The device type will automatically be recognized using the image resolution. Apple TV screenshots
-should be stored in a subdirectory named appleTV with language folders inside of it. iMessage
-screenshots, like Apple TV screenshots, should also be stored in a subdirectory named iMessage
-with language folders inside of it.
+import socket
 
-The screenshots can be named whatever you want, but keep in mind they are sorted alphabetically.
+try:
+    socket.create_connection(("8.8.8.8", 53), timeout=3)
+except OSError:
+    print("ไม่สามารถเชื่อมต่ออินเทอร์เน็ตได้")
