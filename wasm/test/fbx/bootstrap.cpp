@@ -1,11 +1,9 @@
-#include <stdio.h>
-#include "VROViewScene.h"
-#include "VRORendererTestHarness.h"
+void setup() {
+  Serial.begin(115200);
+  Serial.println("ESP32 Started");
+}
 
-int main(int argc, char ** argv) {
-#ifdef WASM_PLATFORM
-    VROViewScene *view = new VROViewScene(VRORendererTestType::FBX);
-#else
-    printf("ESM is not defined! Startup canceled");
-#endif
+void loop() {
+  Serial.println("Running...");
+  delay(1000);
 }
