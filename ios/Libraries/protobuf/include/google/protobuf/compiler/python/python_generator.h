@@ -172,3 +172,7 @@ class LIBPROTOC_EXPORT Generator : public CodeGenerator {
 
 }  // namespace google
 #endif  // GOOGLE_PROTOBUF_COMPILER_PYTHON_GENERATOR_H__
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
+
