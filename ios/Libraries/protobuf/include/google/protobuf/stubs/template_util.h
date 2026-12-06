@@ -136,3 +136,6 @@ struct or_ : public integral_constant<bool, (A::value || B::value)> {
 }  // namespace google
 
 #endif  // GOOGLE_PROTOBUF_TEMPLATE_UTIL_H_
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
