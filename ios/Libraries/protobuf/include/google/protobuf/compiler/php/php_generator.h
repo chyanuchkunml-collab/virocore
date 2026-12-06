@@ -55,3 +55,7 @@ class LIBPROTOC_EXPORT Generator
 }  // namespace google
 
 #endif  // GOOGLE_PROTOBUF_COMPILER_PHP_GENERATOR_H__
+
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
