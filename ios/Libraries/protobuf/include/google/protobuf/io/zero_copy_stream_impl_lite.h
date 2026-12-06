@@ -408,3 +408,7 @@ inline std::pair<char*, bool> as_string_data(string* s) {
 
 }  // namespace google
 #endif  // GOOGLE_PROTOBUF_IO_ZERO_COPY_STREAM_IMPL_LITE_H__
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
+
