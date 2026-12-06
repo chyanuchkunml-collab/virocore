@@ -409,3 +409,7 @@ inline void Tokenizer::ParseString(const string& text, string* output) {
 
 }  // namespace google
 #endif  // GOOGLE_PROTOBUF_IO_TOKENIZER_H__
+
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
