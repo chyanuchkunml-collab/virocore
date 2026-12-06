@@ -362,3 +362,7 @@ struct is_convertible
 }  // namespace google
 
 #endif  // GOOGLE_PROTOBUF_TYPE_TRAITS_H_
+
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
