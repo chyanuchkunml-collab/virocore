@@ -481,3 +481,7 @@ template<> struct hash<StringPiece> {
 GOOGLE_PROTOBUF_HASH_NAMESPACE_DECLARATION_END
 
 #endif  // STRINGS_STRINGPIECE_H_
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
+
