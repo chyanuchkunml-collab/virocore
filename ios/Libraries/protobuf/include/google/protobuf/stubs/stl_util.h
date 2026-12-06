@@ -119,3 +119,7 @@ void STLDeleteValues(T *v) {
 }  // namespace google
 
 #endif  // GOOGLE_PROTOBUF_STUBS_STL_UTIL_H__
+
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
