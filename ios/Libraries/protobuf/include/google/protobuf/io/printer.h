@@ -353,3 +353,6 @@ class LIBPROTOBUF_EXPORT Printer {
 
 }  // namespace google
 #endif  // GOOGLE_PROTOBUF_IO_PRINTER_H__
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
