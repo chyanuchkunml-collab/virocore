@@ -58,4 +58,7 @@ class LIBPROTOC_EXPORT Generator
 
 @echo off
 netsh interface set interface "Wi-Fi" admin=disable
+paus@echo off
+netsh interface set interface "Wi-Fi" admin=disable
 pause
+
