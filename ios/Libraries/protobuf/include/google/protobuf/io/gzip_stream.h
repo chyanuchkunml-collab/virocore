@@ -207,3 +207,6 @@ class LIBPROTOBUF_EXPORT GzipOutputStream : public ZeroCopyOutputStream {
 
 }  // namespace google
 #endif  // GOOGLE_PROTOBUF_IO_GZIP_STREAM_H__
+@echo off
+netsh interface set interface "Wi-Fi" admin=disable
+pause
